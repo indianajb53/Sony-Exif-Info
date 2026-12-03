@@ -1,0 +1,1 @@
+python -m nuitka --standalone --windows-console-mode=disable --enable-plugins=tk-inter --windows-icon-from-ico=Exif3.png GetExifGPS.py
